@@ -1,0 +1,42 @@
+{
+  "schema": "verifrax.host-records.v1",
+  "rule": "Byte-identical copies of files of this repository, placed where the page can read them. Change the source, then copy again.",
+  "files": [
+    {
+      "path": "records/authority/AUTHORITY-0001.json",
+      "source": "public/authority/AUTHORITY-0001.json",
+      "sha256": "92ce18ee110fb1dc93d2ef87fb8ff51a2cc37c85a332c6b44fc37b4fbf0b4ba7",
+      "bytes": 965
+    },
+    {
+      "path": "records/authority/AUTHORITY-0001.digest.txt",
+      "source": "public/authority/AUTHORITY-0001.digest.txt",
+      "sha256": "e5cd2842461877bdeb90a616b8297827ddc21ff97cde5bed7c11a9332d3e9836",
+      "bytes": 65
+    },
+    {
+      "path": "records/seals/seal_9c1568bb9ef7423283ca56ecdb7dc278.json",
+      "source": "public/seals/seal_9c1568bb9ef7423283ca56ecdb7dc278.json",
+      "sha256": "87f59ef93c0cb807a7de479c6862e4d78f37e3599cb23387437868058ff9be30",
+      "bytes": 509
+    },
+    {
+      "path": "records/genesis/SEAL-0001.json",
+      "source": "public/genesis/SEAL-0001.json",
+      "sha256": "05b27a196325282ba71f17d6ef0d5bf5eda5875e1bf55a13615f60e2121c448e",
+      "bytes": 303
+    },
+    {
+      "path": "records/objects/authority-object-0001.json",
+      "source": "authorities/current/authority-object-0001.json",
+      "sha256": "f36ba3da626635b0871485b333cf27c486a394347e447ebde58b5cd008e1fe46",
+      "bytes": 1984
+    },
+    {
+      "path": "records/authority-ledger.json",
+      "source": "authority-ledger.json",
+      "sha256": "1b915252ccc8ae5d67f83ec310f0320f92667d6c68268ceb71479c31cd09c839",
+      "bytes": 1007
+    }
+  ]
+}
