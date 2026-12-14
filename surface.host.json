@@ -5,6 +5,11 @@
   "role": "authority",
   "title": "AUCTORISEAL Authority Surface",
   "description": "Authority reference surface for the VERIFRAX public perimeter. This surface publishes authority reference only. It does not execute runtime, publish proof, determine verification truth, or accept intake.",
+  "entry": {
+    "headline": "See who may authorize an action.",
+    "promise": "Each authority record published here says who holds it, what it permits and where it is used. Look one up and check it yourself. Free, with no account.",
+    "audience": "For auditors, security leads and anyone asked who approved an automated action."
+  },
   "deployMode": "static-root",
   "adjacentHosts": {
     "Root": "https://www.verifrax.net",
