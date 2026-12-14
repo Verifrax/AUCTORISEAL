@@ -96,7 +96,7 @@ If you discover a security vulnerability:
 3. Contact the maintainer privately.
 
 ### Preferred Contact
-- Email: `security@auctoriseal.org` (if configured)
+- Email: `security@verifrax.net`
 - Otherwise: direct maintainer contact as listed in `GOVERNANCE.md`
 
 Provide:
